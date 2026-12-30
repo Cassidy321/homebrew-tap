@@ -1,6 +1,6 @@
 cask "bilby" do
-  version "0.1.0"
-  sha256 "a7e50611bd5ac25c1839f234681e1fa5b2480b48859d5e9fe605d615ba2c28fc"
+  version "0.1.1"
+  sha256 "09be8810c659f38985502b0895a0bc67470a2fb9be364c0b85cf9071486e8939"
 
   url "https://github.com/Cassidy321/bilby/releases/download/v#{version}/Bilby-#{version}.dmg"
   name "Bilby"
